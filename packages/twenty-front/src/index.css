@@ -24,6 +24,16 @@ html {
   zoom: var(--t-zoom);
 }
 
+@media screen {
+  html,
+  body,
+  #root {
+    /* Older WebKit already adjusts viewport units for root zoom. A definite
+       containing height lets the app layout fill the viewport at any scale. */
+    height: 100%;
+  }
+}
+
 html.dark {
   color-scheme: dark;
 }

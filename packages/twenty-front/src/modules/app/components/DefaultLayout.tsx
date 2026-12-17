@@ -23,7 +23,7 @@ import { themeCssVariables } from 'twenty-ui/theme';
 
 const StyledViewport = styled.div`
   background: ${themeCssVariables.grayScale.gray3};
-  height: calc(100dvh / var(--t-zoom, 1));
+  height: 100%;
   overflow: clip;
   position: relative;
   transition: background-color
@@ -53,7 +53,7 @@ const StyledLayout = styled.div`
   background: ${themeCssVariables.grayScale.gray3};
   display: flex;
   flex-direction: column;
-  height: calc(100dvh / var(--t-zoom, 1));
+  height: 100%;
   overflow: clip;
   position: relative;
   scrollbar-color: ${themeCssVariables.border.color.medium} transparent;
